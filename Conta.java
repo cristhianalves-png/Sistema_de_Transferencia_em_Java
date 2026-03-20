@@ -1,4 +1,3 @@
-// Jvdroid-main: Banco.java
 
 public class Conta {
     public int numero;
